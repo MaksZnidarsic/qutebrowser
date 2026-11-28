@@ -145,4 +145,4 @@ def setup(c):
     c.colors.tooltip.fg = colors['text']
 
 
-    c.colors.webpage.bg = '#000000'
+    # c.colors.webpage.bg = '#000000'

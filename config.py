@@ -50,6 +50,11 @@ c.content.blocking.adblock.lists = [
     "https://easylist.to/easylist/easylist.txt",
     "https://easylist.to/easylist/easyprivacy.txt",
     "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
+    "https://secure.fanboy.co.nz/fanboy-annoyance.txt",
+    "https://secure.fanboy.co.nz/fanboy-annoyance_ubo.txt",
+    "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter.txt",
+    "https://malware-filter.gitlab.io/malware-filter/phishing-filter.txt",
+    "https://malware-filter.gitlab.io/malware-filter/tracking-filter.txt",
 ]
 
 c.content.blocking.hosts.lists = [
@@ -95,6 +100,10 @@ c.url.searchengines = {
     'fr' : 'https://franja.si/iskanje?q={}',
 
     'm' : 'https://www.openstreetmap.org/search?query={}',
+
+    'no' : 'https://search.nixos.org/options?channel=unstable&query={}',
+    'np' : 'https://search.nixos.org/packages?channel=unstable&query={}',
+    'nw' : 'https://wiki.nixos.org/w/index.php?search={}',
 
     's' : 'https://www.startpage.com/do/search?query={}',
 
