@@ -26,15 +26,18 @@ def setup(c):
 
 
     c.colors.completion.category.bg = colors['bg']
+    c.colors.completion.category.border.bottom = colors['bg']
+    c.colors.completion.category.border.top = colors['bg']
     c.colors.completion.category.fg = colors['fg']
 
     c.colors.completion.even.bg = colors['bg']
     c.colors.completion.odd.bg = colors['bg_alt']
     c.colors.completion.fg = colors['fg']
-
     c.colors.completion.match.fg = colors['color2']
 
     c.colors.completion.item.selected.bg = colors['bg']
+    c.colors.completion.item.selected.border.bottom = colors['bg']
+    c.colors.completion.item.selected.border.top = colors['bg']
     c.colors.completion.item.selected.fg = colors['color3']
     c.colors.completion.item.selected.match.fg = colors['color2']
 
