@@ -13,7 +13,7 @@ def setup(c):
         'subtle' : '#808080',
 
         'color1' : '#d8bffe',
-        'color2' : '#b19ede',
+        'color2' : '#a998d8', # '#b19ede',
         'color3' : '#67609f',
         'color4' : '#f8f088',
         'color5' : '#f7af41',
@@ -33,13 +33,13 @@ def setup(c):
     c.colors.completion.even.bg = colors['bg']
     c.colors.completion.odd.bg = colors['bg_alt']
     c.colors.completion.fg = colors['fg']
-    c.colors.completion.match.fg = colors['color2']
+    c.colors.completion.match.fg = colors['color1']
 
     c.colors.completion.item.selected.bg = colors['bg']
     c.colors.completion.item.selected.border.bottom = colors['bg']
     c.colors.completion.item.selected.border.top = colors['bg']
     c.colors.completion.item.selected.fg = colors['color3']
-    c.colors.completion.item.selected.match.fg = colors['color2']
+    c.colors.completion.item.selected.match.fg = colors['color1']
 
     c.colors.completion.scrollbar.bg = colors['bg']
     c.colors.completion.scrollbar.fg = colors['bg']

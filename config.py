@@ -86,7 +86,7 @@ c.hints.padding['right'] = 1
 
 from os.path import expanduser
 
-start_page = expanduser('~/.config/qutebrowser/start-page.html')
+start_page = 'about:blank' # expanduser('~/.config/qutebrowser/start-page.html')
 c.url.default_page = start_page
 c.url.start_pages = [start_page]
 
